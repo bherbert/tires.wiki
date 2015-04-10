@@ -1,6 +1,6 @@
 ## Welcome to the tires wiki!
 
-I discovered Brett Terpstra's "doing" script and thought it might scratch a personal itch; the keeping tabs on what I'm "doing" regarding the tires going on/off my motorcycle.
+I discovered Brett Terpstra's "doing" script and thought it might scratch a personal itch; that of keeping tabs on what I'm "doing" regarding the tires going on/off my motorcycle.
 
 So, I cloned the **doing** repo and created **tires**.
 
